@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="IMGSRC.JPG.JPG" width="100%" alt="Neon Developer Banner"/>
+<img src=IMGSRC.JPG.JPG.HEIC" width="100%" alt="Neon Developer Banner"/>
 
 </div>
 
@@ -14,7 +14,7 @@
 <td width="30%" align="center">
 
 <!-- YOUR PROFILE PHOTO -->
-<img src="IMGSRC.JPG.JPG" width="200" alt="Pritam Mandal"/>
+<img src="IMGSRC.JPG.JPG.HEIC" width="200" alt="Pritam Mandal"/>
 
 </td>
 
